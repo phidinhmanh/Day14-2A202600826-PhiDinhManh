@@ -26,11 +26,13 @@ class ChromaDBStore:
             path=persist_dir,
             settings=Settings(anonymized_telemetry=False)
         )
+        self.embedding_function = chromadb.utils.embedding_functions.DefaultEmbeddingFunction()
         self.collection = self.client.get_or_create_collection(
             name=collection_name,
+            embedding_function=self.embedding_function,
             metadata={"hnsw:space": "cosine"}
         )
-        self.llm = LLMClient()
+        self.llm = LLMClient(model=os.getenv("EMBEDDING_MODEL", "gemini/gemma-4-31b-it"))
         self.chunker = chunker or StructureChunker()
 
     def set_chunker(self, chunker: "StructureChunker") -> None:
@@ -77,11 +79,8 @@ class ChromaDBStore:
         if not new_chunks:
             return len(chunks)
 
-        # Generate embeddings
+        # Prepare texts and metadata
         texts = [c["text"] for c in new_chunks]
-        embeddings = [self.llm.get_embedding(t) for t in texts]
-
-        # Prepare metadata
         metadatas = []
         for c in new_chunks:
             m = c["metadata"].copy()
@@ -94,7 +93,6 @@ class ChromaDBStore:
         self.collection.add(
             ids=[c["chunk_id"] for c in new_chunks],
             documents=texts,
-            embeddings=embeddings,
             metadatas=metadatas,
         )
 
@@ -108,10 +106,8 @@ class ChromaDBStore:
         if self.collection.count() == 0:
             return []
         
-        query_embedding = self.llm.get_embedding(query)
-        
         results = self.collection.query(
-            query_embeddings=[query_embedding],
+            query_texts=[query],
             n_results=min(top_k, self.collection.count()),
             include=["documents", "metadatas", "distances"],
         )

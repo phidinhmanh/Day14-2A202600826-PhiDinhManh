@@ -1,0 +1,41 @@
+{
+  "version": "test",
+  "agent": "probe",
+  "model": "x",
+  "totals": {
+    "cases": 10,
+    "passed": 10,
+    "failed": 0,
+    "errors": 0,
+    "pass_rate": 1.0
+  },
+  "latency": {
+    "avg": 0.06,
+    "p50": 0.062,
+    "p95": 0.062,
+    "p99": 0.062
+  },
+  "judge": {
+    "avg_score": 4.0,
+    "avg_agreement": 1.0,
+    "avg_accuracy": 4.0,
+    "avg_tone": 4.0,
+    "avg_completeness": 4.0
+  },
+  "retrieval": {
+    "avg_hit_rate": 0.0,
+    "avg_mrr": 0.0
+  },
+  "tokens": {
+    "prompt": 0,
+    "completion": 0,
+    "total": 0,
+    "estimated": true
+  },
+  "cost_usd": 0.0,
+  "pricing_per_1m_tokens": {
+    "prompt": 0.15,
+    "completion": 0.6
+  },
+  "timestamp": "2026-06-16 16:42:29"
+}

@@ -6,12 +6,15 @@ import time
 from engine.runner import BenchmarkRunner
 from agent.main_agent import SupportAgent
 from agent.chromdb_store import ChromaDBStore
+from agent.chunker import StructureChunker
 from engine.retrieval_eval import RetrievalEvaluator
 from engine.llm_judge import LLMJudge
 
 
 DATASET_PATH = "data/golden_set.jsonl"
 HANDBOOK_PATH = "data/Employee Handbook.md"
+# Cap the dataset for fast dev runs. Override via env: MAX_CASES=50 python main.py
+MAX_CASES = int(os.getenv("MAX_CASES", "10"))
 
 
 async def index_handbook(vector_store: ChromaDBStore) -> bool:
@@ -33,7 +36,7 @@ async def index_handbook(vector_store: ChromaDBStore) -> bool:
     return True
 
 
-async def run_benchmark_with_results(agent_version: str, agent_class=SupportAgent):
+async def run_benchmark_with_results(agent_version: str, agent_class=SupportAgent, vector_store: ChromaDBStore | None = None):
     """Run the full benchmark pipeline for one agent variant and return (results, summary, overall)."""
     print(f"\n{'='*60}")
     print(f"🚀 Khởi động Benchmark cho {agent_version} ({agent_class.__name__})")
@@ -51,17 +54,23 @@ async def run_benchmark_with_results(agent_version: str, agent_class=SupportAgen
         print(f"❌ File {DATASET_PATH} rỗng. Hãy tạo ít nhất 1 test case.")
         return None, None, None
 
+    if MAX_CASES > 0 and len(dataset) > MAX_CASES:
+        print(f"⚡ Capping dataset: {len(dataset)} → {MAX_CASES} (set MAX_CASES=0 to disable)")
+        dataset = dataset[:MAX_CASES]
+
     print(f"📊 Dataset: {len(dataset)} test cases loaded")
 
-    # Initialize components
-    vector_store = ChromaDBStore()
+    # Initialize components — caller may pass a pre-built store
+    # (V2 needs its own collection + chunker; V1 uses the default).
+    if vector_store is None:
+        vector_store = ChromaDBStore()
     if not await index_handbook(vector_store):
         return None, None, None
 
     # Build agent (V1 / V2) with its own collection
     agent = agent_class(vector_store)
     evaluator = RetrievalEvaluator()
-    judge = LLMJudge()
+    judge = LLMJudge(primary_model=os.getenv("JUDGE_MODEL", "gemini/gemma-4-31b-it"))
 
     # Run benchmark
     runner = BenchmarkRunner(agent, evaluator, judge, version=agent_version)
@@ -104,9 +113,9 @@ async def run_benchmark_with_results(agent_version: str, agent_class=SupportAgen
     return results, summary, overall
 
 
-async def run_benchmark(version, agent_class=SupportAgent):
+async def run_benchmark(version, agent_class=SupportAgent, vector_store: ChromaDBStore | None = None):
     """Run benchmark and return summary only."""
-    _, summary, _ = await run_benchmark_with_results(version, agent_class)
+    _, summary, _ = await run_benchmark_with_results(version, agent_class, vector_store)
     return summary
 
 
@@ -153,11 +162,22 @@ async def main():
         print(f"⚠️ AgentV2 import failed: {e}. Falling back to SupportAgent for V2.")
         v2_class = SupportAgent
 
+    # Build per-version stores so V1 and V2 each get their own
+    # collection + chunker (A/B must compare apples to apples).
+    v1_store = ChromaDBStore()
+    v2_chunker = StructureChunker(chunk_size=350, chunk_overlap=50)
+    v2_store = ChromaDBStore(
+        collection_name=os.getenv("AGENT_V2_COLLECTION", "handbook_v2"),
+        chunker=v2_chunker,
+    )
+
     # Run V1
-    v1_summary = await run_benchmark("Agent_V1_Base", SupportAgent)
+    v1_summary = await run_benchmark("Agent_V1_Base", SupportAgent, v1_store)
 
     # Run V2
-    v2_results, v2_summary, v2_overall = await run_benchmark_with_results("Agent_V2_Optimized", v2_class)
+    v2_results, v2_summary, v2_overall = await run_benchmark_with_results(
+        "Agent_V2_Optimized", v2_class, v2_store,
+    )
 
     if not v1_summary or not v2_summary:
         print("❌ Không thể chạy Benchmark. Kiểm tra lại data/golden_set.jsonl và LLM endpoint.")

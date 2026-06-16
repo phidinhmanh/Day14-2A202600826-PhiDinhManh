@@ -112,8 +112,13 @@ def test_rate_limit_retry_then_success(monkeypatch):
     pytest_asyncio = pytest.importorskip("pytest_asyncio")
     from openai import RateLimitError
     from engine import runner
+    from unittest.mock import MagicMock
 
     class StubJudge:
+        async def evaluate_multi_judge(self, q, a, gt):
+            return {"final_score": 4.0, "agreement_rate": 1.0,
+                    "sub_scores": {"accuracy": 4.0, "tone": 4.0, "completeness": 4.0},
+                    "score_diff": 0, "reasoning": "", "same_model": True, "models": {}}
         async def check_position_bias(self, a, b):
             return {"has_position_bias": False, "preference_order_1": "A", "preference_order_2": "A", "verdict": "no bias"}
 
@@ -124,7 +129,7 @@ def test_rate_limit_retry_then_success(monkeypatch):
         async def query(self, q):
             self.attempts += 1
             if self.attempts == 1:
-                raise RateLimitError("rate limited (stub)", response=type("R", (), {"status_code": 429})(), body=None)
+                raise RateLimitError("rate limited (stub)", response=MagicMock(status_code=429, headers={}), body=None)
             return {"answer": "ok", "contexts": [], "retrieved_ids": [],
                     "metadata": {"model": "x", "prompt_tokens": 1, "completion_tokens": 1, "total_tokens": 2, "usage_estimated": False}}
 
@@ -168,6 +173,10 @@ def test_batch_size_enforced(monkeypatch):
                     "metadata": {"model": "x", "prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0, "usage_estimated": True}}
 
     class StubJudge:
+        async def evaluate_multi_judge(self, q, a, gt):
+            return {"final_score": 4.0, "agreement_rate": 1.0,
+                    "sub_scores": {"accuracy": 4.0, "tone": 4.0, "completeness": 4.0},
+                    "score_diff": 0, "reasoning": "", "same_model": True, "models": {}}
         async def check_position_bias(self, a, b):
             return {"has_position_bias": False, "preference_order_1": "A", "preference_order_2": "A", "verdict": "no bias"}
 
