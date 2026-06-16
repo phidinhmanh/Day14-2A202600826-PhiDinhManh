@@ -1,6 +1,4 @@
 .env
+.venv/
+.chroma_data/
 __pycache__/
-*.pyc
-.DS_Store
-reports/
-data/golden_set.jsonl
