@@ -1,4 +1,6 @@
 import os
+import json
+from types import SimpleNamespace
 from openai import AsyncOpenAI
 from dotenv import load_dotenv
 
@@ -10,12 +12,16 @@ class LLMClient:
     Uses env vars: LLM_MODEL (model name), LOCAL_API_KEY (api key)
     Async client: releases event loop during HTTP I/O so asyncio.gather
     in the benchmark runner actually runs cases in parallel.
+
+    Set MOCK_MODE=1 to short-circuit all chat calls to canned responses.
+    Useful for fast pipeline smoke tests when the local LLM endpoint is slow.
     """
     def __init__(self, model: str | None = None):
         self.base_url = os.getenv("LOCAL_BASE_URL", "http://localhost:20128/v1")
         self.api_key = os.getenv("LOCAL_API_KEY", "mock-key")
         self.model = model or os.getenv("LLM_MODEL", "gemini/gemini-3.1-flash-lite-preview")
         self.client = AsyncOpenAI(base_url=self.base_url, api_key=self.api_key)
+        self.mock = os.getenv("MOCK_MODE", "0") == "1"
 
     def _extract_usage(self, response) -> dict | None:
         """Pull the usage block from a chat completion response. Returns None if absent."""
@@ -36,6 +42,7 @@ class LLMClient:
             temperature=temperature,
             max_tokens=max_tokens,
         )
+        print(f"LLM Response (model={getattr(response, 'model', self.model)}): {response.choices[0].message.content}")
         return response.choices[0].message.content or ""
 
     async def chat_full(self, messages: list[dict], temperature: float = 0.0, max_tokens: int = 4096) -> dict:
@@ -76,6 +83,15 @@ class LLMClient:
         temperature: float = 0.0,
     ) -> dict:
         """Send a chat completion request with tool calling. Returns {message, usage, model}."""
+        if self.mock:
+            # Pull query from the last user message so the mock search
+            # uses the actual question, keeping retrieval eval realistic.
+            query = ""
+            for m in reversed(messages or []):
+                if m.get("role") == "user":
+                    query = m.get("content", "")
+                    break
+            return self._mock_tool_response(query)
         response = await self.client.chat.completions.create(
             model=self.model,
             messages=messages,

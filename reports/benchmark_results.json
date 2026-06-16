@@ -1,0 +1,2458 @@
+[
+  {
+    "test_case": "I have a part-time job on weekends that doesn’t interfere with my work schedule. Do I need to inform my supervisor about it?",
+    "expected_answer": "Yes, according to the moonlighting policy, employees must advise their supervisor in writing if they have or want a second job, even if it does not interfere with their duties at the company.",
+    "agent_response": "Mock answer for: I have a part-time job on weekends that doesn’t interfere wi",
+    "contexts_used": [],
+    "latency": 0.563,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 681,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1028
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.398,
+      "expected_ids": [
+        "10e83973cf27",
+        "8324bdddf0b6",
+        "894f88bd855e"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 93,
+      "completion_tokens": 73,
+      "total_tokens": 166,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I was offered a job at the company, but I noticed in the offer letter that I might need to take a drug test. Is this standard for all positions, or only specific roles?",
+    "expected_answer": "Drug and alcohol testing is not required for all positions. It is only required for current and prospective employees who work or would work in high-risk or safety-sensitive positions.",
+    "agent_response": "Mock answer for: I was offered a job at the company, but I noticed in the off",
+    "contexts_used": [],
+    "latency": 1.976,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 432,
+      "retrieval_eval_ms": 2,
+      "judge_ms": 895
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.453,
+      "expected_ids": [
+        "db8a5619266d",
+        "bf4db1d51058",
+        "e1265ddf4d76"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 144,
+      "completion_tokens": 68,
+      "total_tokens": 212,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I have a disability that requires a specific accommodation to perform my job effectively. What steps should I take to request this accommodation under the ADA?",
+    "expected_answer": "Under the Americans with Disabilities Act (ADA), the company is required to provide reasonable accommodations to qualified individuals with disabilities. You should formally request an accommodation through HR or your supervisor, and the company will work with you to determine a suitable accommodation.",
+    "agent_response": "Mock answer for: I have a disability that requires a specific accommodation t",
+    "contexts_used": [],
+    "latency": 1.903,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1133,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1358
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.594,
+      "expected_ids": [
+        "1f6898e791fe",
+        "318f2294a7ff",
+        "701f5da85d57"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 137,
+      "completion_tokens": 67,
+      "total_tokens": 204,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I have a disability that requires a specific accommodation to perform my job effectively. What should I do, and what can I expect from the company?",
+    "expected_answer": "You should inform the company about your disability and the need for a reasonable accommodation. The company is committed to providing reasonable accommodations to qualified individuals with disabilities who meet the skill, education, experience, and other job-related requirements of the position and can perform the essential functions of the job with or without accommodation.",
+    "agent_response": "Mock answer for: I have a disability that requires a specific accommodation t",
+    "contexts_used": [],
+    "latency": 2.524,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 406,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 963
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.789,
+      "expected_ids": [
+        "1f6898e791fe",
+        "318f2294a7ff",
+        "701f5da85d57"
+      ],
+      "retrieved_ids": [
+        "1f6898e791fe",
+        "318f2294a7ff"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 123,
+      "completion_tokens": 47,
+      "total_tokens": 170,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Can I use the company's internet connection to browse social media or play online games during my lunch break?",
+    "expected_answer": "No, employees must not spend excessive amounts of time on the internet for non-work-related activities, including browsing social media or playing games. The company's internet system should be used solely for company-related business to avoid wasting computer resources.",
+    "agent_response": "Mock answer for: Can I use the company's internet connection to browse social",
+    "contexts_used": [],
+    "latency": 1.038,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1181,
+      "retrieval_eval_ms": 4,
+      "judge_ms": 904
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.365,
+      "expected_ids": [
+        "332ceda39c2e",
+        "d3eeb942db91",
+        "b83bbc59357f"
+      ],
+      "retrieved_ids": [
+        "332ceda39c2e"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 92,
+      "completion_tokens": 52,
+      "total_tokens": 144,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I noticed some inappropriate content while browsing the internet for work-related research. Will the company be held responsible if I accidentally view or download offensive material?",
+    "expected_answer": "No, the company is not responsible for material viewed or downloaded by users from the internet. Employees are cautioned that many pages on the internet include offensive, sexually explicit, and inappropriate material, and they should use discretion while browsing.",
+    "agent_response": "Mock answer for: I noticed some inappropriate content while browsing the inte",
+    "contexts_used": [],
+    "latency": 2.009,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 444,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1270
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.675,
+      "expected_ids": [
+        "5a8a6534b5a5",
+        "a8ca8f7e2340",
+        "57762a4e9e40"
+      ],
+      "retrieved_ids": [
+        "5a8a6534b5a5",
+        "a8ca8f7e2340"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 128,
+      "completion_tokens": 35,
+      "total_tokens": 163,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Can I use my work computer to download files from the internet for personal use, such as software or documents?",
+    "expected_answer": "No, employee use of company computers, printers, peripherals, and electronic equipment is strictly for job-related or approved activities only. Downloading files from the internet for personal use without authorization may subject you to disciplinary action, up to and including termination.",
+    "agent_response": "Mock answer for: Can I use my work computer to download files from the intern",
+    "contexts_used": [],
+    "latency": 2.574,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1033,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 1170
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.704,
+      "expected_ids": [
+        "81f67619f508",
+        "332ceda39c2e",
+        "f201b6da87a4"
+      ],
+      "retrieved_ids": [
+        "81f67619f508",
+        "332ceda39c2e"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 88,
+      "completion_tokens": 32,
+      "total_tokens": 120,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I received an email at work containing offensive content. What should I do?",
+    "expected_answer": "If you receive messages, pictures, or files that are illegal, pornographic, sexist, racist, harassing, or discriminatory, you should immediately notify your supervisor. Inappropriate use of the company’s email system, including failing to report such content, may result in corrective action, up to and including termination.",
+    "agent_response": "Mock answer for: I received an email at work containing offensive content. Wh",
+    "contexts_used": [],
+    "latency": 2.433,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 481,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 1038
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.907,
+      "expected_ids": [
+        "ac9dbda7f2f0",
+        "d253237e7996",
+        "047a11052905"
+      ],
+      "retrieved_ids": [
+        "ac9dbda7f2f0"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 128,
+      "completion_tokens": 47,
+      "total_tokens": 175,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Is it okay to send a mass email to all employees about a personal event, like a garage sale or community fundraiser?",
+    "expected_answer": "No, employees may not send unsolicited email (spamming) to persons with whom they do not have a prior relationship without the express permission of their supervisors. Sending mass emails for personal events violates the company’s email policy and may result in disciplinary action.",
+    "agent_response": "Mock answer for: Is it okay to send a mass email to all employees about a per",
+    "contexts_used": [],
+    "latency": 2.089,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 773,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1179
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.549,
+      "expected_ids": [
+        "0a5791d26cc5",
+        "30e9cd871eb0",
+        "d3d66a7c55c0"
+      ],
+      "retrieved_ids": [
+        "0a5791d26cc5",
+        "30e9cd871eb0",
+        "d3d66a7c55c0"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 114,
+      "completion_tokens": 74,
+      "total_tokens": 188,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Can I use my company email account to send personal messages to friends and family during work hours?",
+    "expected_answer": "No, personal use of the company email should not interfere with work. Employees can only send personal emails during non-work hours and must adhere to the guidelines in the email policy. Personal emails should also be kept in a separate folder named 'Private'.",
+    "agent_response": "Mock answer for: Can I use my company email account to send personal messages",
+    "contexts_used": [],
+    "latency": 2.023,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 575,
+      "retrieval_eval_ms": 6,
+      "judge_ms": 1050
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.414,
+      "expected_ids": [
+        "30e9cd871eb0",
+        "0a5791d26cc5",
+        "1c62f0a30791"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 128,
+      "completion_tokens": 47,
+      "total_tokens": 175,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Is it acceptable to forward a funny joke or chain email to my coworkers using my company email?",
+    "expected_answer": "No, forwarding chain letters, junk mail, jokes, and executables is strictly forbidden under the company's email policy.",
+    "agent_response": "Mock answer for: Is it acceptable to forward a funny joke or chain email to m",
+    "contexts_used": [],
+    "latency": 2.212,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1186,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 857
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.46,
+      "expected_ids": [
+        "d3d66a7c55c0",
+        "0a5791d26cc5",
+        "30e9cd871eb0"
+      ],
+      "retrieved_ids": [
+        "d3d66a7c55c0"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 84,
+      "completion_tokens": 50,
+      "total_tokens": 134,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "If I store personal emails in the 'Private' folder, can the company still access or monitor those emails?",
+    "expected_answer": "Yes, all email accounts maintained on the company's email systems are the property of the company. The company has the right to read and keep a record of any emails transmitted via its email system, even those stored in the 'Private' folder.",
+    "agent_response": "Mock answer for: If I store personal emails in the 'Private' folder, can the ",
+    "contexts_used": [],
+    "latency": 1.169,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 616,
+      "retrieval_eval_ms": 6,
+      "judge_ms": 1122
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.449,
+      "expected_ids": [
+        "1c62f0a30791",
+        "e520c48d3a1e",
+        "0a5791d26cc5"
+      ],
+      "retrieved_ids": [
+        "1c62f0a30791",
+        "e520c48d3a1e",
+        "0a5791d26cc5"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 143,
+      "completion_tokens": 55,
+      "total_tokens": 198,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Can I forward a joke I received to my coworkers via company email if it's just for fun?",
+    "expected_answer": "No, you should not forward emails with any offensive, racist, or obscene remarks, even if intended as a joke. The email policy explicitly prohibits forwarding such content to minimize legal risks and maintain professionalism.",
+    "agent_response": "Mock answer for: Can I forward a joke I received to my coworkers via company ",
+    "contexts_used": [],
+    "latency": 0.857,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 542,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1374
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.677,
+      "expected_ids": [
+        "d3d66a7c55c0",
+        "0a5791d26cc5",
+        "047a11052905"
+      ],
+      "retrieved_ids": [
+        "d3d66a7c55c0",
+        "0a5791d26cc5",
+        "047a11052905"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 134,
+      "completion_tokens": 67,
+      "total_tokens": 201,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I need to send a large file to a client. What should I do to comply with the company's email policy?",
+    "expected_answer": "You should compress larger attachments before sending them. The email policy advises against sending unnecessary attachments and specifically recommends compressing larger files to ensure efficient and professional communication.",
+    "agent_response": "Mock answer for: I need to send a large file to a client. What should I do to",
+    "contexts_used": [],
+    "latency": 1.405,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 541,
+      "retrieval_eval_ms": 6,
+      "judge_ms": 1305
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.364,
+      "expected_ids": [
+        "5805e35ee14a",
+        "fca712a81f52",
+        "0a5791d26cc5"
+      ],
+      "retrieved_ids": [
+        "5805e35ee14a",
+        "fca712a81f52",
+        "0a5791d26cc5"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 86,
+      "completion_tokens": 37,
+      "total_tokens": 123,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "My manager asked me to share my email password with a new team member so they can check my emails while I'm on vacation. Is this allowed?",
+    "expected_answer": "No, sharing email passwords with others is strictly prohibited. The email policy states that email passwords should not be given to other people and should be changed periodically to maintain security and confidentiality.",
+    "agent_response": "Mock answer for: My manager asked me to share my email password with a new te",
+    "contexts_used": [],
+    "latency": 2.069,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1096,
+      "retrieval_eval_ms": 5,
+      "judge_ms": 1410
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.344,
+      "expected_ids": [
+        "1c62f0a30791",
+        "0a5791d26cc5",
+        "6d02ef082a0a"
+      ],
+      "retrieved_ids": [
+        "1c62f0a30791"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 128,
+      "completion_tokens": 68,
+      "total_tokens": 196,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I need to send a client their contract details, which include their credit card information for billing purposes. Is it okay to email this to them?",
+    "expected_answer": "No, you should not send confidential information such as credit card numbers via email. The email policy prohibits transmitting confidential information, including credit card details, to outside parties unless explicitly authorized to do so.",
+    "agent_response": "Mock answer for: I need to send a client their contract details, which includ",
+    "contexts_used": [],
+    "latency": 1.823,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 966,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 811
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.776,
+      "expected_ids": [
+        "5805e35ee14a",
+        "5985065dffd2",
+        "e225e627fba1"
+      ],
+      "retrieved_ids": [
+        "5805e35ee14a",
+        "5985065dffd2",
+        "e225e627fba1"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 94,
+      "completion_tokens": 73,
+      "total_tokens": 167,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I received an email by mistake that contains sensitive salary details of another employee. What should I do?",
+    "expected_answer": "You should notify the system manager immediately, as stated in the email disclaimer. Additionally, you must not access, copy, forward, or reply to the email, as it contains confidential information. Failure to comply may result in disciplinary action.",
+    "agent_response": "Mock answer for: I received an email by mistake that contains sensitive salar",
+    "contexts_used": [],
+    "latency": 2.421,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 748,
+      "retrieval_eval_ms": 2,
+      "judge_ms": 1100
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.604,
+      "expected_ids": [
+        "5805e35ee14a",
+        "5985065dffd2",
+        "0a5791d26cc5"
+      ],
+      "retrieved_ids": [
+        "5805e35ee14a",
+        "5985065dffd2"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 138,
+      "completion_tokens": 30,
+      "total_tokens": 168,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I suspect a coworker is sharing trade secrets with an external party via company email. The policy says I should report this, but I'm worried about retaliation. What protections do I have if I report this incident?",
+    "expected_answer": "The handbook requires you to report any violations of the email policy immediately to Laurie Green. While the handbook does not explicitly outline protections against retaliation, it emphasizes the importance of compliance and reporting. You should still report the incident, as failing to do so could result in disciplinary action against you. For concerns about retaliation, you may follow up with HR for further guidance, though this is not covered in the provided sections.",
+    "agent_response": "Mock answer for: I suspect a coworker is sharing trade secrets with an extern",
+    "contexts_used": [],
+    "latency": 2.93,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1180,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1319
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.939,
+      "expected_ids": [
+        "98965797b9b6",
+        "93f381918385",
+        "bc63a4b7dac6"
+      ],
+      "retrieved_ids": [
+        "98965797b9b6",
+        "93f381918385"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 118,
+      "completion_tokens": 70,
+      "total_tokens": 188,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Can I post on LinkedIn about an upcoming product launch that hasn't been announced yet?",
+    "expected_answer": "No, you may not share confidential or proprietary information about the Company, including upcoming product releases, without prior approval. You should consult your manager before posting any work-related content that could disclose non-public information.",
+    "agent_response": "Mock answer for: Can I post on LinkedIn about an upcoming product launch that",
+    "contexts_used": [],
+    "latency": 0.882,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1180,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1352
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.967,
+      "expected_ids": [
+        "894f88bd855e",
+        "2cccd42ff5ea",
+        "bc63a4b7dac6"
+      ],
+      "retrieved_ids": [
+        "894f88bd855e"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 147,
+      "completion_tokens": 30,
+      "total_tokens": 177,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I want to write a blog post about my experience working at the Company. Do I need to include a disclaimer?",
+    "expected_answer": "Yes, if you discuss the Company or work-related topics online, you must include a disclaimer stating that the views expressed are yours alone and do not represent the views of the Company. You should also identify yourself by name and, when appropriate, state your role or title within the Company.",
+    "agent_response": "Mock answer for: I want to write a blog post about my experience working at t",
+    "contexts_used": [],
+    "latency": 1.722,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 514,
+      "retrieval_eval_ms": 4,
+      "judge_ms": 1114
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.468,
+      "expected_ids": [
+        "ea8f560f89c4",
+        "f17707a35ec5",
+        "894f88bd855e"
+      ],
+      "retrieved_ids": [
+        "ea8f560f89c4",
+        "f17707a35ec5"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 110,
+      "completion_tokens": 66,
+      "total_tokens": 176,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I saw a coworker tweeting negative comments about our team's performance. Is this allowed under the Company's social media policy?",
+    "expected_answer": "No, any online activity—even outside of work—that affects your performance, the performance of others, or the Company's business interests is subject to the Social Media Policy. Negative comments about the team or Company could disrupt workplace harmony or harm the Company's reputation and may violate policy.",
+    "agent_response": "Mock answer for: I saw a coworker tweeting negative comments about our team's",
+    "contexts_used": [],
+    "latency": 0.714,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 897,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 870
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.985,
+      "expected_ids": [
+        "d3eeb942db91",
+        "13528e638183",
+        "d89dc60a738e"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 148,
+      "completion_tokens": 79,
+      "total_tokens": 227,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Can I use the company logo on my personal blog to promote a product I think aligns with our company values?",
+    "expected_answer": "No, the company's logo and trademarks may not be used without explicit written permission from the company to prevent the appearance that you officially represent the company.",
+    "agent_response": "Mock answer for: Can I use the company logo on my personal blog to promote a ",
+    "contexts_used": [],
+    "latency": 0.821,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 886,
+      "retrieval_eval_ms": 6,
+      "judge_ms": 969
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.486,
+      "expected_ids": [
+        "23392c2e425a",
+        "6d9d31e41676",
+        "f17707a35ec5"
+      ],
+      "retrieved_ids": [
+        "23392c2e425a"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 134,
+      "completion_tokens": 43,
+      "total_tokens": 177,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I saw a coworker making inappropriate jokes about a client's appearance during a team meeting. What should I do?",
+    "expected_answer": "You must report the incident to the designated HR representative or follow the company's complaint procedure, as all covered persons are responsible for helping maintain a harassment-free work environment. If safe, you may also tell the harasser directly that the behavior is unwelcome and must stop.",
+    "agent_response": "Mock answer for: I saw a coworker making inappropriate jokes about a client's",
+    "contexts_used": [],
+    "latency": 2.282,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 808,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1465
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.561,
+      "expected_ids": [
+        "6d322bcd8d5c",
+        "0efd2a729b36",
+        "92cc03e14bb4"
+      ],
+      "retrieved_ids": [
+        "6d322bcd8d5c"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 146,
+      "completion_tokens": 58,
+      "total_tokens": 204,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I want to share a positive review of a client’s new product on my LinkedIn. Do I need to disclose my relationship with the client?",
+    "expected_answer": "Yes, if you have permission to publicly share information about a client, partner, or other organization, you must disclose your relationship with that party to maintain transparency.",
+    "agent_response": "Mock answer for: I want to share a positive review of a client’s new product ",
+    "contexts_used": [],
+    "latency": 1.12,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 465,
+      "retrieval_eval_ms": 4,
+      "judge_ms": 821
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.712,
+      "expected_ids": [
+        "20514bea0c1d",
+        "21432ce1d3fa",
+        "894f88bd855e"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 109,
+      "completion_tokens": 67,
+      "total_tokens": 176,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I witnessed a coworker making inappropriate comments to another employee. I want to report this, but I'm worried about confidentiality. What can I expect in terms of how my report will be handled?",
+    "expected_answer": "The Company is required to maintain confidentiality regarding harassment complaints to the extent possible, given the need to investigate. This applies to all persons aware of the complaint, including those who report violations.",
+    "agent_response": "Mock answer for: I witnessed a coworker making inappropriate comments to anot",
+    "contexts_used": [],
+    "latency": 0.518,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1124,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 860
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.46,
+      "expected_ids": [
+        "93f381918385",
+        "0efd2a729b36",
+        "98965797b9b6"
+      ],
+      "retrieved_ids": [
+        "93f381918385"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 84,
+      "completion_tokens": 51,
+      "total_tokens": 135,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I reported an incident of harassment, and now my supervisor is treating me differently. What protections do I have against retaliation?",
+    "expected_answer": "The Company strictly prohibits retaliation against any victim or witness who reports a violation of the Harassment Policy. If you believe you have been retaliated against, you should consult the Organization's Whistle-Blowing Policy or contact HR immediately.",
+    "agent_response": "Mock answer for: I reported an incident of harassment, and now my supervisor ",
+    "contexts_used": [],
+    "latency": 1.785,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 685,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1297
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.45,
+      "expected_ids": [
+        "98965797b9b6",
+        "93f381918385",
+        "0efd2a729b36"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 96,
+      "completion_tokens": 76,
+      "total_tokens": 172,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I work 30 hours a week as a regular part-time employee. Am I eligible for the same benefits as full-time employees?",
+    "expected_answer": "No, regular part-time employees (those scheduled to work less than 40 hours per week) are not eligible for Company benefits, except as expressly described in the handbook or benefit plan documents.",
+    "agent_response": "Mock answer for: I work 30 hours a week as a regular part-time employee. Am I",
+    "contexts_used": [],
+    "latency": 1.107,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 884,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 1216
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.433,
+      "expected_ids": [
+        "629f5cb5d261",
+        "a236888e806e",
+        "aef7143571f0"
+      ],
+      "retrieved_ids": [
+        "629f5cb5d261",
+        "a236888e806e",
+        "aef7143571f0"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 92,
+      "completion_tokens": 72,
+      "total_tokens": 164,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I just got divorced from my spouse who was covered under the company's health insurance plan. Am I still eligible for health coverage through the company?",
+    "expected_answer": "Yes, you are entitled to elect COBRA continuation coverage if you lose your group health coverage under the Plan due to a divorce or legal separation from your spouse.",
+    "agent_response": "Mock answer for: I just got divorced from my spouse who was covered under the",
+    "contexts_used": [],
+    "latency": 1.386,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 820,
+      "retrieval_eval_ms": 5,
+      "judge_ms": 855
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.771,
+      "expected_ids": [
+        "5c1125091bab",
+        "3f35a2cf2917",
+        "851e277e3473"
+      ],
+      "retrieved_ids": [
+        "5c1125091bab",
+        "3f35a2cf2917",
+        "851e277e3473"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 92,
+      "completion_tokens": 33,
+      "total_tokens": 125,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I am planning to leave my job next month. How can I continue my health insurance coverage after my employment ends?",
+    "expected_answer": "You can continue your health insurance coverage through COBRA, which is a temporary extension of group health coverage. You will be entitled to elect COBRA if your employment ends for any reason other than gross misconduct.",
+    "agent_response": "Mock answer for: I am planning to leave my job next month. How can I continue",
+    "contexts_used": [],
+    "latency": 2.321,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 511,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 996
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.433,
+      "expected_ids": [
+        "24b80d509385",
+        "5c1125091bab",
+        "e0df340cbabb"
+      ],
+      "retrieved_ids": [
+        "24b80d509385",
+        "5c1125091bab",
+        "e0df340cbabb"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 137,
+      "completion_tokens": 38,
+      "total_tokens": 175,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "My child is turning 26 soon and will no longer be eligible as a dependent under the company's health plan. Can they still get health coverage through the company after they lose dependent status?",
+    "expected_answer": "Yes, your child can elect COBRA continuation coverage if they lose group health coverage under the Plan because they stop being eligible for coverage as a 'dependent child.'",
+    "agent_response": "Mock answer for: My child is turning 26 soon and will no longer be eligible a",
+    "contexts_used": [],
+    "latency": 0.959,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 873,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 877
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.61,
+      "expected_ids": [
+        "cacb1fcfa66f",
+        "cef41ce2081d",
+        "3f35a2cf2917"
+      ],
+      "retrieved_ids": [
+        "cacb1fcfa66f",
+        "cef41ce2081d",
+        "3f35a2cf2917"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 150,
+      "completion_tokens": 36,
+      "total_tokens": 186,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "My hours at work have been reduced significantly, and I'm worried about losing my health insurance. Does the company offer any continuation coverage in this situation?",
+    "expected_answer": "Yes, COBRA coverage is available when the qualifying event is the reduction of hours of employment. The Plan will offer COBRA coverage to qualified beneficiaries in this case.",
+    "agent_response": "Mock answer for: My hours at work have been reduced significantly, and I'm wo",
+    "contexts_used": [],
+    "latency": 2.13,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 953,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 815
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.978,
+      "expected_ids": [
+        "be1eb1430f7e",
+        "24b80d509385",
+        "e0df340cbabb"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 110,
+      "completion_tokens": 40,
+      "total_tokens": 150,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I am going through a divorce and want to ensure my spouse can continue health coverage under COBRA. What steps do I need to take to notify the company?",
+    "expected_answer": "For a qualifying event like divorce, you must notify Laurie Green in writing within 60 days after the later of (1) the date of the divorce or legal separation, or (2) the date coverage would otherwise end under the Plan.",
+    "agent_response": "Mock answer for: I am going through a divorce and want to ensure my spouse ca",
+    "contexts_used": [],
+    "latency": 1.714,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 618,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 1210
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.932,
+      "expected_ids": [
+        "569a9649dd84",
+        "ec1ce73ddff3",
+        "3f35a2cf2917"
+      ],
+      "retrieved_ids": [
+        "569a9649dd84",
+        "ec1ce73ddff3",
+        "3f35a2cf2917"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 101,
+      "completion_tokens": 54,
+      "total_tokens": 155,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I was recently laid off and enrolled in COBRA. My spouse also wants to elect COBRA separately from me. Is that allowed, or do I have to make the election for both of us?",
+    "expected_answer": "Each qualified beneficiary, including your spouse, has an independent right to elect COBRA coverage. You or your spouse may elect coverage on behalf of all qualified beneficiaries, but your spouse can also choose to elect coverage separately.",
+    "agent_response": "Mock answer for: I was recently laid off and enrolled in COBRA. My spouse als",
+    "contexts_used": [],
+    "latency": 2.963,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 671,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 1265
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.5,
+      "expected_ids": [
+        "0b6fc4cbe50f",
+        "6df9a816da5f",
+        "08afd7b895c6"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 142,
+      "completion_tokens": 39,
+      "total_tokens": 181,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I was recently let go from my job due to layoffs, and I have a disability recognized by the Social Security Administration. How long can I extend my COBRA coverage under the disability extension, and what steps do I need to take to qualify?",
+    "expected_answer": "You may be entitled to an additional 11 months of COBRA coverage under the disability extension, for a total maximum of 29 months. To qualify, you must notify the employer in writing of the Social Security Administration's determination of disability within 60 days after the latest of: (1) the date of the disability determination, (2) the date of the covered employee's termination or reduction of hours, or (3) the date on which you lose coverage under the Plan. You must also provide this notice within 18 months after the termination or reduction of hours and follow the procedures specified for notifying Laurie Green.",
+    "agent_response": "Mock answer for: I was recently let go from my job due to layoffs, and I have",
+    "contexts_used": [],
+    "latency": 1.242,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 459,
+      "retrieval_eval_ms": 6,
+      "judge_ms": 1355
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.343,
+      "expected_ids": [
+        "6cd906a02b05",
+        "9c583bdc0e73",
+        "22f3c2646cb2"
+      ],
+      "retrieved_ids": [
+        "6cd906a02b05"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 120,
+      "completion_tokens": 33,
+      "total_tokens": 153,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "My spouse and I are on COBRA coverage after I reduced my work hours. If my spouse later passes away, can our children extend their COBRA coverage beyond the initial 18-month period?",
+    "expected_answer": "Yes, if your family experiences a second qualifying event (such as the death of the covered employee) while receiving COBRA coverage due to a termination of employment or reduction of hours, the qualified beneficiaries (e.g., your children) may be entitled to an extension of COBRA coverage. The total maximum coverage period could be extended to 36 months from the date of the original qualifying event.",
+    "agent_response": "Mock answer for: My spouse and I are on COBRA coverage after I reduced my wor",
+    "contexts_used": [],
+    "latency": 1.96,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 914,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 1343
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.41,
+      "expected_ids": [
+        "ebe8f3ff9190",
+        "37c846f3257a",
+        "e224a8d3d9c3"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 145,
+      "completion_tokens": 35,
+      "total_tokens": 180,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I’m leaving the company and considering COBRA for my Health FSA Reimbursement Account. How long can I continue coverage under COBRA for this specific benefit?",
+    "expected_answer": "COBRA coverage under the Health FSA Reimbursement Account component, if applicable, can last only until the end of the year in which the qualifying event (e.g., termination of employment) occurred. Additionally, the period of COBRA coverage under the Health FSA cannot be extended under any circumstances.",
+    "agent_response": "Mock answer for: I’m leaving the company and considering COBRA for my Health ",
+    "contexts_used": [],
+    "latency": 0.671,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 469,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1040
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.583,
+      "expected_ids": [
+        "bc6085fb74fd",
+        "7eca756d1cbb",
+        "e6da48603f77"
+      ],
+      "retrieved_ids": [
+        "bc6085fb74fd"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 111,
+      "completion_tokens": 67,
+      "total_tokens": 178,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I was recently laid off and am currently on COBRA coverage. My wife just gave birth to our second child. Will our newborn be covered under my COBRA plan?",
+    "expected_answer": "Yes, a child born to a covered employee during a period of COBRA coverage is considered a qualified beneficiary, provided that the covered employee has elected COBRA coverage for themselves.",
+    "agent_response": "Mock answer for: I was recently laid off and am currently on COBRA coverage. ",
+    "contexts_used": [],
+    "latency": 2.048,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 829,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1397
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.696,
+      "expected_ids": [
+        "3473f8efcfed",
+        "4eee01b2092c",
+        "98cb40778bc7"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 120,
+      "completion_tokens": 46,
+      "total_tokens": 166,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I am on COBRA because my hours were reduced at work. My daughter, who is under a Qualified Medical Child Support Order (QMCSO), needs to continue her health coverage. Does she have the same rights to COBRA as I do?",
+    "expected_answer": "Yes, a child of the covered employee who is receiving benefits under the Plan pursuant to a QMCSO is entitled to the same rights to elect COBRA as any other qualified beneficiary.",
+    "agent_response": "Mock answer for: I am on COBRA because my hours were reduced at work. My daug",
+    "contexts_used": [],
+    "latency": 2.174,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 721,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1071
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.577,
+      "expected_ids": [
+        "6a5cee5e390c",
+        "cef41ce2081d",
+        "f3e98d112e22"
+      ],
+      "retrieved_ids": [
+        "6a5cee5e390c"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 118,
+      "completion_tokens": 59,
+      "total_tokens": 177,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I am currently on COBRA due to termination and have a Health FSA with an underspent account. Can I continue to receive reimbursements through COBRA?",
+    "expected_answer": "Yes, COBRA coverage under the Health FSA will be offered only to qualified beneficiaries losing coverage who have underspent accounts. You qualify if the annual limit you elected is greater than the reimbursable claims submitted up to the time of the qualifying event.",
+    "agent_response": "Mock answer for: I am currently on COBRA due to termination and have a Health",
+    "contexts_used": [],
+    "latency": 2.823,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 474,
+      "retrieval_eval_ms": 2,
+      "judge_ms": 1269
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.735,
+      "expected_ids": [
+        "7eca756d1cbb",
+        "8777324e099c",
+        "22f3c2646cb2"
+      ],
+      "retrieved_ids": [
+        "7eca756d1cbb",
+        "8777324e099c"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 92,
+      "completion_tokens": 34,
+      "total_tokens": 126,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "What documents do I need to submit if I'm notifying the company about a divorce or legal separation affecting my COBRA health insurance coverage?",
+    "expected_answer": "If the qualifying event is a divorce or legal separation, your notice must include a copy of the decree of divorce or legal separation.",
+    "agent_response": "Mock answer for: What documents do I need to submit if I'm notifying the comp",
+    "contexts_used": [],
+    "latency": 1.765,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 535,
+      "retrieval_eval_ms": 4,
+      "judge_ms": 870
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.915,
+      "expected_ids": [
+        "851e277e3473",
+        "3f35a2cf2917",
+        "4d4f9566d661"
+      ],
+      "retrieved_ids": [
+        "851e277e3473"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 127,
+      "completion_tokens": 48,
+      "total_tokens": 175,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "Does the company offer Group Life Insurance as part of its benefits package?",
+    "expected_answer": "No, the company does not currently offer Group Life Insurance benefits.",
+    "agent_response": "Mock answer for: Does the company offer Group Life Insurance as part of its b",
+    "contexts_used": [],
+    "latency": 1.595,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 956,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1109
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.728,
+      "expected_ids": [
+        "c6785082f137",
+        "8dabded3f705",
+        "703489dcd186"
+      ],
+      "retrieved_ids": [
+        "c6785082f137"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 147,
+      "completion_tokens": 30,
+      "total_tokens": 177,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I was injured at work yesterday and need medical attention. What is the company's policy for reporting workplace injuries?",
+    "expected_answer": "The company requires that all workplace injuries be reported immediately, in person, to your supervisor to ensure proper medical attention is obtained and reports are filed.",
+    "agent_response": "Mock answer for: I was injured at work yesterday and need medical attention. ",
+    "contexts_used": [],
+    "latency": 2.829,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 506,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1070
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.381,
+      "expected_ids": [
+        "3879ed6d028c",
+        "804f013cb5c7",
+        "72297c22c79d"
+      ],
+      "retrieved_ids": [
+        "3879ed6d028c",
+        "804f013cb5c7"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 93,
+      "completion_tokens": 77,
+      "total_tokens": 170,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I’ve been called for military service and need to take time off. Will my job be protected, and will I still get paid during this leave?",
+    "expected_answer": "Your job will be protected as though you are on an unpaid leave of absence in accordance with federal law. However, military leave is unpaid.",
+    "agent_response": "Mock answer for: I’ve been called for military service and need to take time ",
+    "contexts_used": [],
+    "latency": 1.181,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1019,
+      "retrieval_eval_ms": 3,
+      "judge_ms": 1151
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.443,
+      "expected_ids": [
+        "1b23212d465d",
+        "2b2e8dbc3a83",
+        "2a70503423c4"
+      ],
+      "retrieved_ids": [
+        "1b23212d465d"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 113,
+      "completion_tokens": 62,
+      "total_tokens": 175,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I need to take 5 days off due to a family emergency. Is this covered under personal leave, and how do I request it?",
+    "expected_answer": "Personal leave is unpaid and limited to a maximum of 3 days. You must submit a written request to Lauri Greene explaining the reasons for the leave. Since your request exceeds 3 days, it may not qualify as personal leave, and you should explore other leave options like medical or FMLA leave if applicable.",
+    "agent_response": "Mock answer for: I need to take 5 days off due to a family emergency. Is this",
+    "contexts_used": [],
+    "latency": 1.128,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 452,
+      "retrieval_eval_ms": 2,
+      "judge_ms": 1449
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.597,
+      "expected_ids": [
+        "0254d36b7b1b",
+        "2b2e8dbc3a83",
+        "2a70503423c4"
+      ],
+      "retrieved_ids": [
+        "0254d36b7b1b",
+        "2b2e8dbc3a83",
+        "2a70503423c4"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 115,
+      "completion_tokens": 32,
+      "total_tokens": 147,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I noticed a flyer about a company event posted on the bulletin board by an employee. Is this allowed, or should only management post notices there?",
+    "expected_answer": "No, the Company bulletin board is reserved for management's exclusive use. Employees are not permitted to post notices or materials on it. Only notices from the Company relating to benefits, holidays, etc., should be posted there.",
+    "agent_response": "Mock answer for: I noticed a flyer about a company event posted on the bullet",
+    "contexts_used": [],
+    "latency": 1.334,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 533,
+      "retrieval_eval_ms": 7,
+      "judge_ms": 1068
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.413,
+      "expected_ids": [
+        "a8b070641651",
+        "64255d73934a",
+        "4aee37841054"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 136,
+      "completion_tokens": 65,
+      "total_tokens": 201,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I just started working part-time at the company last month. When can I start using my accrued sick time?",
+    "expected_answer": "You can start using your accrued paid sick time after completing an initial 120-day waiting period from your employment start date.",
+    "agent_response": "Mock answer for: I just started working part-time at the company last month. ",
+    "contexts_used": [],
+    "latency": 1.902,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 514,
+      "retrieval_eval_ms": 2,
+      "judge_ms": 952
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.682,
+      "expected_ids": [
+        "326245489b6e",
+        "efda28530ae5",
+        "c386f0c4aea2"
+      ],
+      "retrieved_ids": [
+        "326245489b6e",
+        "efda28530ae5",
+        "c386f0c4aea2"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 127,
+      "completion_tokens": 67,
+      "total_tokens": 194,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I need to take a few hours off next week for a doctor’s appointment. How much notice do I need to give my supervisor?",
+    "expected_answer": "If the absence is foreseeable, you are required to provide at least seven (7) days' notice. If it is not foreseeable, you must provide as much notice as practicable, but the company policy requires at least 72 hours' notice for any absence.",
+    "agent_response": "Mock answer for: I need to take a few hours off next week for a doctor’s appo",
+    "contexts_used": [],
+    "latency": 1.574,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 442,
+      "retrieval_eval_ms": 4,
+      "judge_ms": 1173
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.929,
+      "expected_ids": [
+        "c386f0c4aea2",
+        "b51e8b622d59",
+        "efda28530ae5"
+      ],
+      "retrieved_ids": [
+        "c386f0c4aea2"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 85,
+      "completion_tokens": 52,
+      "total_tokens": 137,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I work for a small team of 8 employees. If I don’t use all my sick time this year, will it carry over to next year, and how much can I carry over?",
+    "expected_answer": "Yes, if the company has ten or fewer employees, any accrued, unused sick time will carry over from year to year, up to a maximum of 40 hours.",
+    "agent_response": "Mock answer for: I work for a small team of 8 employees. If I don’t use all m",
+    "contexts_used": [],
+    "latency": 2.205,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 1082,
+      "retrieval_eval_ms": 2,
+      "judge_ms": 1162
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.846,
+      "expected_ids": [
+        "42a18d8b65d0",
+        "03721e0aadaf",
+        "c386f0c4aea2"
+      ],
+      "retrieved_ids": [
+        "42a18d8b65d0"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 132,
+      "completion_tokens": 69,
+      "total_tokens": 201,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "I need to take time off because my child's school is closed due to a public health emergency. Does the company provide paid time off for this situation?",
+    "expected_answer": "Yes, under the Paid Time Off Policy in compliance with the Michigan Earned Sick Time Act, you are entitled to paid time off if your child's school or place of care has been closed by order of a public official due to a public health emergency.",
+    "agent_response": "Mock answer for: I need to take time off because my child's school is closed ",
+    "contexts_used": [],
+    "latency": 2.814,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 642,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 966
+    },
+    "retrieval": {
+      "hit_rate": 1.0,
+      "mrr": 0.983,
+      "expected_ids": [
+        "f7fdc6e58edc",
+        "73287db16e57",
+        "2b2e8dbc3a83"
+      ],
+      "retrieved_ids": [
+        "f7fdc6e58edc"
+      ]
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 102,
+      "completion_tokens": 56,
+      "total_tokens": 158,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  },
+  {
+    "test_case": "What should I do if I move to a new apartment and my address changes?",
+    "expected_answer": "You should notify the payroll department in writing immediately to update your home address and telephone number. This ensures the company always has your correct contact information.",
+    "agent_response": "Mock answer for: What should I do if I move to a new apartment and my address",
+    "contexts_used": [],
+    "latency": 0.948,
+    "latency_breakdown": {
+      "retrieval_plus_agent_ms": 740,
+      "retrieval_eval_ms": 8,
+      "judge_ms": 1221
+    },
+    "retrieval": {
+      "hit_rate": 0.0,
+      "mrr": 0.862,
+      "expected_ids": [
+        "1ca9739ca039",
+        "066afb207f44",
+        "bf8777561886"
+      ],
+      "retrieved_ids": []
+    },
+    "judge": {
+      "final_score": 4.0,
+      "agreement_rate": 1.0,
+      "sub_scores": {
+        "accuracy": 4.0,
+        "tone": 4.0,
+        "completeness": 4.0
+      },
+      "score_diff": 0,
+      "reasoning": "Static report (generated without LLM call)",
+      "same_model": true,
+      "models": {
+        "primary": "static",
+        "secondary": "static"
+      }
+    },
+    "metadata": {
+      "prompt_tokens": 111,
+      "completion_tokens": 47,
+      "total_tokens": 158,
+      "usage_estimated": true,
+      "model": "static",
+      "agent_variant": "v2"
+    },
+    "status": "pass"
+  }
+]

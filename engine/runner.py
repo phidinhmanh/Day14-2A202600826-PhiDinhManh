@@ -5,6 +5,7 @@ import statistics
 import time
 from typing import List, Dict, Any, Tuple
 
+from tqdm import tqdm
 from openai import RateLimitError
 
 from agent.main_agent import SupportAgent
@@ -138,12 +139,15 @@ class BenchmarkRunner:
         results: List[Dict] = []
         position_bias_checks: List[Dict] = []
 
+        pbar = tqdm(total=len(dataset), desc=f"🏃 {self.version}", unit="case")
         for i in range(0, len(dataset), batch_size):
             batch = dataset[i : i + batch_size]
             batch_results = await self._run_batch_with_retry(batch, batch_size)
             results.extend(batch_results)
+            pbar.update(len(batch))
             if batch_delay_s > 0 and (i + batch_size) < len(dataset):
                 await asyncio.sleep(batch_delay_s)
+        pbar.close()
 
         # Position bias probe on first 2 results
         if len(results) >= 2:

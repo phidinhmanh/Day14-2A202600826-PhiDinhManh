@@ -1,41 +1,41 @@
 {
-  "version": "test",
-  "agent": "probe",
-  "model": "x",
+  "version": "Agent_V1_Base",
+  "agent": "SupportAgent-v1",
+  "model": "gemini-3.1-flash-lite",
   "totals": {
     "cases": 10,
-    "passed": 10,
-    "failed": 0,
+    "passed": 9,
+    "failed": 1,
     "errors": 0,
-    "pass_rate": 1.0
+    "pass_rate": 0.9
   },
   "latency": {
-    "avg": 0.06,
-    "p50": 0.062,
-    "p95": 0.062,
-    "p99": 0.062
+    "avg": 125.91,
+    "p50": 70.255,
+    "p95": 369.911,
+    "p99": 369.911
   },
   "judge": {
-    "avg_score": 4.0,
-    "avg_agreement": 1.0,
+    "avg_score": 4.15,
+    "avg_agreement": 0.825,
     "avg_accuracy": 4.0,
-    "avg_tone": 4.0,
-    "avg_completeness": 4.0
+    "avg_tone": 4.6,
+    "avg_completeness": 3.85
   },
   "retrieval": {
-    "avg_hit_rate": 0.0,
-    "avg_mrr": 0.0
+    "avg_hit_rate": 0.8,
+    "avg_mrr": 0.65
   },
   "tokens": {
-    "prompt": 0,
-    "completion": 0,
-    "total": 0,
-    "estimated": true
+    "prompt": 61199,
+    "completion": 846,
+    "total": 62045,
+    "estimated": false
   },
-  "cost_usd": 0.0,
+  "cost_usd": 0.009687,
   "pricing_per_1m_tokens": {
     "prompt": 0.15,
     "completion": 0.6
   },
-  "timestamp": "2026-06-16 16:42:29"
+  "timestamp": "2026-06-16 21:39:25"
 }

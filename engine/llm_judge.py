@@ -95,6 +95,8 @@ class LLMJudge:
         else:
             reasoning = f"Primary judge: {overall_a}/5. Secondary judge: {overall_b}/5. Scores aligned within {score_diff} point(s)."
         
+        print(f"Evaluation complete. Agreement: {agreement*100:.1f}%. {reasoning}")
+        
         return {
             "final_score": avg_score,
             "agreement_rate": agreement,
